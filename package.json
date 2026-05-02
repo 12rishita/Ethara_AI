@@ -1,0 +1,23 @@
+{
+  "name": "team-task-manager-mern",
+  "version": "2.0.0",
+  "private": true,
+  "description": "MERN Team Task Manager with React, Express, MongoDB, and role-based access control.",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "backend:dev": "node --watch backend/src/index.js",
+    "frontend": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "install:frontend": "npm --prefix frontend install",
+    "build": "npm run install:frontend && npm run frontend:build"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.12.1"
+  }
+}
